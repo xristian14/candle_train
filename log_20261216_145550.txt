@@ -1,0 +1,710 @@
+Устройство: cpu
+[2020-01] свечей 14880, строк 595200, y=1 лонг 0.750, шорт 0.743, 8 с
+[2020-02] свечей 13920, строк 556800, y=1 лонг 0.737, шорт 0.737, 3 с
+[2020-03] свечей 14880, строк 595200, y=1 лонг 0.773, шорт 0.769, 12 с
+[2020-04] свечей 12971, строк 518840, y=1 лонг 0.782, шорт 0.769, 9 с
+[2020-05] свечей 12118, строк 484720, y=1 лонг 0.764, шорт 0.754, 13 с
+[2020-06] свечей 14400, строк 576000, y=1 лонг 0.758, шорт 0.761, 7 с
+[2020-07] свечей 14880, строк 595200, y=1 лонг 0.748, шорт 0.743, 6 с
+[2020-08] свечей 14880, строк 595200, y=1 лонг 0.755, шорт 0.750, 9 с
+[2020-09] свечей 14400, строк 576000, y=1 лонг 0.755, шорт 0.749, 7 с
+[2020-10] свечей 14880, строк 595200, y=1 лонг 0.749, шорт 0.732, 7 с
+[2020-11] свечей 10272, строк 410880, y=1 лонг 0.767, шорт 0.758, 12 с
+[2020-12] свечей 14880, строк 595200, y=1 лонг 0.778, шорт 0.762, 25 с
+[2021-01] свечей 14880, строк 595200, y=1 лонг 0.780, шорт 0.774, 58 с
+[2021-02] свечей 13432, строк 537280, y=1 лонг 0.790, шорт 0.786, 42 с
+[2021-03] свечей 14861, строк 594440, y=1 лонг 0.780, шорт 0.777, 53 с
+[2021-04] свечей 14400, строк 576000, y=1 лонг 0.771, шорт 0.771, 35 с
+[2021-05] свечей 14873, строк 594920, y=1 лонг 0.773, шорт 0.777, 128 с
+[2021-06] свечей 14400, строк 576000, y=1 лонг 0.776, шорт 0.776, 144 с
+[2021-07] свечей 14880, строк 595200, y=1 лонг 0.774, шорт 0.771, 62 с
+[2021-08] свечей 14880, строк 595200, y=1 лонг 0.761, шорт 0.764, 60 с
+[2021-09] свечей 14400, строк 576000, y=1 лонг 0.767, шорт 0.765, 41 с
+[2021-10] свечей 14880, строк 595200, y=1 лонг 0.768, шорт 0.769, 45 с
+[2021-11] свечей 14400, строк 576000, y=1 лонг 0.763, шорт 0.770, 32 с
+[2021-12] свечей 14880, строк 595200, y=1 лонг 0.768, шорт 0.772, 42 с
+[2022-01] свечей 14880, строк 595200, y=1 лонг 0.766, шорт 0.771, 49 с
+[2022-02] свечей 13440, строк 537600, y=1 лонг 0.776, шорт 0.772, 44 с
+[2022-03] свечей 14880, строк 595200, y=1 лонг 0.764, шорт 0.765, 34 с
+[2022-04] свечей 14400, строк 576000, y=1 лонг 0.759, шорт 0.762, 27 с
+[2022-05] свечей 14860, строк 594400, y=1 лонг 0.764, шорт 0.769, 59 с
+[2022-06] свечей 14400, строк 576000, y=1 лонг 0.765, шорт 0.772, 96 с
+[2022-07] свечей 14880, строк 595200, y=1 лонг 0.770, шорт 0.768, 52 с
+[2022-08] свечей 13440, строк 537600, y=1 лонг 0.749, шорт 0.749, 30 с
+[2022-09] свечей 13439, строк 537560, y=1 лонг 0.748, шорт 0.743, 33 с
+[2022-10] свечей 14400, строк 576000, y=1 лонг 0.729, шорт 0.726, 20 с
+[2022-11] свечей 13440, строк 537600, y=1 лонг 0.742, шорт 0.741, 24 с
+[2022-12] свечей 14880, строк 595200, y=1 лонг 0.694, шорт 0.695, 11 с
+[2023-01] свечей 14880, строк 595200, y=1 лонг 0.722, шорт 0.707, 21 с
+[2023-02] свечей 13440, строк 537600, y=1 лонг 0.734, шорт 0.733, 24 с
+[2023-03] свечей 14880, строк 595200, y=1 лонг 0.749, шорт 0.750, 52 с
+[2023-04] свечей 14400, строк 576000, y=1 лонг 0.733, шорт 0.727, 29 с
+[2023-05] свечей 14880, строк 595200, y=1 лонг 0.725, шорт 0.727, 26 с
+[2023-06] свечей 14400, строк 576000, y=1 лонг 0.731, шорт 0.724, 30 с
+[2023-07] свечей 14880, строк 595200, y=1 лонг 0.698, шорт 0.698, 16 с
+[2023-08] свечей 14880, строк 595200, y=1 лонг 0.684, шорт 0.691, 17 с
+[2023-09] свечей 14395, строк 575800, y=1 лонг 0.701, шорт 0.695, 14 с
+[2023-10] свечей 14880, строк 595200, y=1 лонг 0.728, шорт 0.715, 29 с
+[2023-11] свечей 14400, строк 576000, y=1 лонг 0.727, шорт 0.726, 22 с
+[2023-12] свечей 14880, строк 595200, y=1 лонг 0.734, шорт 0.730, 21 с
+[2024-01] свечей 14880, строк 595200, y=1 лонг 0.744, шорт 0.735, 31 с
+[2024-02] свечей 13920, строк 556800, y=1 лонг 0.735, шорт 0.726, 28 с
+[2024-03] свечей 14880, строк 595200, y=1 лонг 0.753, шорт 0.744, 72 с
+[2024-04] свечей 14400, строк 576000, y=1 лонг 0.747, шорт 0.743, 40 с
+[2024-05] свечей 14880, строк 595200, y=1 лонг 0.737, шорт 0.730, 28 с
+[2024-06] свечей 14400, строк 576000, y=1 лонг 0.708, шорт 0.705, 17 с
+[2024-07] свечей 14880, строк 595200, y=1 лонг 0.744, шорт 0.735, 28 с
+[2024-08] свечей 14880, строк 595200, y=1 лонг 0.748, шорт 0.746, 39 с
+[2024-09] свечей 14400, строк 576000, y=1 лонг 0.729, шорт 0.728, 26 с
+[2024-10] свечей 14876, строк 595040, y=1 лонг 0.721, шорт 0.724, 25 с
+[2024-11] свечей 14400, строк 576000, y=1 лонг 0.748, шорт 0.736, 59 с
+[2024-12] свечей 14880, строк 595200, y=1 лонг 0.740, шорт 0.740, 51 с
+[2025-01] свечей 14880, строк 595200, y=1 лонг 0.735, шорт 0.730, 52 с
+[2025-02] свечей 13440, строк 537600, y=1 лонг 0.726, шорт 0.727, 37 с
+[2025-03] свечей 14880, строк 595200, y=1 лонг 0.733, шорт 0.735, 58 с
+[2025-04] свечей 14400, строк 576000, y=1 лонг 0.727, шорт 0.728, 37 с
+[2025-05] свечей 14880, строк 595200, y=1 лонг 0.719, шорт 0.719, 31 с
+[2025-06] свечей 14400, строк 576000, y=1 лонг 0.708, шорт 0.715, 23 с
+[2025-07] свечей 14880, строк 595200, y=1 лонг 0.704, шорт 0.700, 23 с
+[2025-08] свечей 14874, строк 594960, y=1 лонг 0.702, шорт 0.701, 25 с
+[2025-09] свечей 14400, строк 576000, y=1 лонг 0.688, шорт 0.688, 20 с
+[2025-10] свечей 14880, строк 595200, y=1 лонг 0.717, шорт 0.721, 50 с
+[2025-11] свечей 14400, строк 576000, y=1 лонг 0.734, шорт 0.739, 68 с
+[2025-12] свечей 14880, строк 595200, y=1 лонг 0.728, шорт 0.725, 40 с
+[2026-01] свечей 14880, строк 595200, y=1 лонг 0.711, шорт 0.710, 35 с
+[2026-02] свечей 13440, строк 537600, y=1 лонг 0.746, шорт 0.748, 114 с
+[2026-03] свечей 14880, строк 595200, y=1 лонг 0.745, шорт 0.747, 77 с
+[2026-04] свечей 14400, строк 576000, y=1 лонг 0.733, шорт 0.727, 32 с
+[2026-05] свечей 14880, строк 595200, y=1 лонг 0.714, шорт 0.712, 24 с
+[2026-06] свечей 14400, строк 576000, y=1 лонг 0.734, шорт 0.748, 55 с
+[2026-07] свечей 14880, строк 595200, y=1 лонг 0.715, шорт 0.718, 25 с
+[2026-08] свечей 14880, строк 595200, y=1 лонг 0.707, шорт 0.702, 25 с
+[2026-09] свечей 14400, строк 576000, y=1 лонг 0.717, шорт 0.717, 27 с
+[2026-10] свечей 14871, строк 594840, y=1 лонг 0.706, шорт 0.711, 26 с
+[2026-11] свечей 14400, строк 576000, y=1 лонг 0.726, шорт 0.738, 54 с
+
+Всего свечей: 1200242. Обучение: 41597240 строк, проверка: 6412440 строк.
+Доля y=1 в обучении: 0.7423
+Logloss константы на проверке: 0.5901 (сеть должна быть ниже)
+
+=== 6-8-1: параметров 65 ===
+эпоха 1/200: train logloss 0.4618 | val logloss 0.3002, accuracy 0.8668 | 2 с
+эпоха 2/200: train logloss 0.2784 | val logloss 0.2725, accuracy 0.8728 | 2 с
+эпоха 3/200: train logloss 0.2662 | val logloss 0.2596, accuracy 0.8789 | 2 с
+эпоха 4/200: train logloss 0.2550 | val logloss 0.2512, accuracy 0.8812 | 2 с
+эпоха 5/200: train logloss 0.2510 | val logloss 0.2494, accuracy 0.8806 | 2 с
+эпоха 6/200: train logloss 0.2498 | val logloss 0.2481, accuracy 0.8816 | 2 с
+эпоха 7/200: train logloss 0.2493 | val logloss 0.2478, accuracy 0.8815 | 2 с
+эпоха 8/200: train logloss 0.2491 | val logloss 0.2475, accuracy 0.8818 | 2 с
+эпоха 9/200: train logloss 0.2489 | val logloss 0.2477, accuracy 0.8813 | 2 с
+эпоха 10/200: train logloss 0.2488 | val logloss 0.2472, accuracy 0.8819 | 2 с
+эпоха 11/200: train logloss 0.2486 | val logloss 0.2474, accuracy 0.8816 | 1 с
+эпоха 12/200: train logloss 0.2486 | val logloss 0.2478, accuracy 0.8809 | 1 с
+эпоха 13/200: train logloss 0.2485 | val logloss 0.2469, accuracy 0.8822 | 1 с
+эпоха 14/200: train logloss 0.2484 | val logloss 0.2471, accuracy 0.8819 | 1 с
+эпоха 15/200: train logloss 0.2484 | val logloss 0.2470, accuracy 0.8819 | 2 с
+эпоха 16/200: train logloss 0.2484 | val logloss 0.2470, accuracy 0.8819 | 2 с
+эпоха 17/200: train logloss 0.2483 | val logloss 0.2470, accuracy 0.8818 | 2 с
+эпоха 18/200: train logloss 0.2483 | val logloss 0.2474, accuracy 0.8812 | 2 с
+эпоха 19/200: train logloss 0.2483 | val logloss 0.2471, accuracy 0.8817 | 2 с
+эпоха 20/200: train logloss 0.2483 | val logloss 0.2474, accuracy 0.8812 | 2 с
+эпоха 21/200: train logloss 0.2483 | val logloss 0.2467, accuracy 0.8822 | 2 с
+эпоха 22/200: train logloss 0.2482 | val logloss 0.2467, accuracy 0.8822 | 2 с
+эпоха 23/200: train logloss 0.2482 | val logloss 0.2468, accuracy 0.8820 | 2 с
+эпоха 24/200: train logloss 0.2482 | val logloss 0.2471, accuracy 0.8815 | 2 с
+эпоха 25/200: train logloss 0.2482 | val logloss 0.2467, accuracy 0.8821 | 2 с
+эпоха 26/200: train logloss 0.2482 | val logloss 0.2478, accuracy 0.8805 | 2 с
+эпоха 27/200: train logloss 0.2482 | val logloss 0.2476, accuracy 0.8808 | 2 с
+эпоха 28/200: train logloss 0.2482 | val logloss 0.2474, accuracy 0.8811 | 1 с
+эпоха 29/200: train logloss 0.2482 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 30/200: train logloss 0.2482 | val logloss 0.2467, accuracy 0.8821 | 1 с
+эпоха 31/200: train logloss 0.2482 | val logloss 0.2468, accuracy 0.8820 | 2 с
+эпоха 32/200: train logloss 0.2482 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 33/200: train logloss 0.2482 | val logloss 0.2465, accuracy 0.8825 | 2 с
+эпоха 34/200: train logloss 0.2482 | val logloss 0.2472, accuracy 0.8814 | 2 с
+эпоха 35/200: train logloss 0.2482 | val logloss 0.2471, accuracy 0.8816 | 2 с
+эпоха 36/200: train logloss 0.2482 | val logloss 0.2474, accuracy 0.8811 | 2 с
+эпоха 37/200: train logloss 0.2482 | val logloss 0.2469, accuracy 0.8818 | 2 с
+эпоха 38/200: train logloss 0.2482 | val logloss 0.2468, accuracy 0.8819 | 2 с
+эпоха 39/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8819 | 2 с
+эпоха 40/200: train logloss 0.2481 | val logloss 0.2472, accuracy 0.8812 | 2 с
+эпоха 41/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8816 | 2 с
+эпоха 42/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8822 | 2 с
+эпоха 43/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 44/200: train logloss 0.2481 | val logloss 0.2474, accuracy 0.8810 | 2 с
+эпоха 45/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8818 | 2 с
+эпоха 46/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 47/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8821 | 2 с
+эпоха 48/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8821 | 2 с
+эпоха 49/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 50/200: train logloss 0.2481 | val logloss 0.2465, accuracy 0.8824 | 2 с
+эпоха 51/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 52/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8821 | 2 с
+эпоха 53/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 54/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 55/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 56/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8814 | 2 с
+эпоха 57/200: train logloss 0.2481 | val logloss 0.2474, accuracy 0.8810 | 2 с
+эпоха 58/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 59/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8817 | 2 с
+эпоха 60/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 61/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8814 | 2 с
+эпоха 62/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8817 | 2 с
+эпоха 63/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 64/200: train logloss 0.2481 | val logloss 0.2474, accuracy 0.8810 | 2 с
+эпоха 65/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 66/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8813 | 1 с
+эпоха 67/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 68/200: train logloss 0.2481 | val logloss 0.2463, accuracy 0.8827 | 2 с
+эпоха 69/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8813 | 2 с
+эпоха 70/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8814 | 1 с
+эпоха 71/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 72/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8814 | 2 с
+эпоха 73/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8816 | 2 с
+эпоха 74/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 75/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 76/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 77/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8813 | 2 с
+эпоха 78/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 79/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8814 | 2 с
+эпоха 80/200: train logloss 0.2481 | val logloss 0.2465, accuracy 0.8823 | 2 с
+эпоха 81/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8822 | 2 с
+эпоха 82/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8819 | 2 с
+эпоха 83/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8819 | 2 с
+эпоха 84/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 85/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 86/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8813 | 2 с
+эпоха 87/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 88/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 89/200: train logloss 0.2481 | val logloss 0.2461, accuracy 0.8832 | 2 с
+эпоха 90/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 91/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8817 | 2 с
+эпоха 92/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 93/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8813 | 1 с
+эпоха 94/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 95/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8819 | 2 с
+эпоха 96/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 97/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8817 | 2 с
+эпоха 98/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8820 | 2 с
+эпоха 99/200: train logloss 0.2481 | val logloss 0.2472, accuracy 0.8812 | 2 с
+эпоха 100/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 101/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8814 | 2 с
+эпоха 102/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8813 | 2 с
+эпоха 103/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8815 | 2 с
+эпоха 104/200: train logloss 0.2481 | val logloss 0.2464, accuracy 0.8826 | 2 с
+эпоха 105/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 106/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 107/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8814 | 2 с
+эпоха 108/200: train logloss 0.2481 | val logloss 0.2472, accuracy 0.8812 | 2 с
+эпоха 109/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8819 | 2 с
+эпоха 110/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 111/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8817 | 2 с
+эпоха 112/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 113/200: train logloss 0.2481 | val logloss 0.2472, accuracy 0.8812 | 2 с
+эпоха 114/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 115/200: train logloss 0.2481 | val logloss 0.2465, accuracy 0.8822 | 2 с
+эпоха 116/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8819 | 2 с
+эпоха 117/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 118/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 119/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8814 | 2 с
+эпоха 120/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 121/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8815 | 2 с
+эпоха 122/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 123/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 124/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 125/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8819 | 2 с
+эпоха 126/200: train logloss 0.2481 | val logloss 0.2471, accuracy 0.8813 | 2 с
+эпоха 127/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8822 | 2 с
+эпоха 128/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 129/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 130/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 131/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8817 | 2 с
+эпоха 132/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 133/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 134/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8817 | 2 с
+эпоха 135/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 136/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 137/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 138/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 139/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 140/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8820 | 2 с
+эпоха 141/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8814 | 2 с
+эпоха 142/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 143/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 144/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8819 | 2 с
+эпоха 145/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 146/200: train logloss 0.2481 | val logloss 0.2465, accuracy 0.8823 | 2 с
+эпоха 147/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8817 | 2 с
+эпоха 148/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8814 | 2 с
+эпоха 149/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8815 | 2 с
+эпоха 150/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8817 | 2 с
+эпоха 151/200: train logloss 0.2481 | val logloss 0.2465, accuracy 0.8823 | 2 с
+эпоха 152/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8814 | 2 с
+эпоха 153/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 154/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 155/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 156/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 157/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 158/200: train logloss 0.2481 | val logloss 0.2470, accuracy 0.8814 | 2 с
+эпоха 159/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 160/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 161/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 162/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 163/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 164/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8821 | 2 с
+эпоха 165/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 166/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 167/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8820 | 2 с
+эпоха 168/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 169/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 170/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 171/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 172/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 173/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8817 | 2 с
+эпоха 174/200: train logloss 0.2481 | val logloss 0.2466, accuracy 0.8820 | 2 с
+эпоха 175/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8819 | 2 с
+эпоха 176/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 177/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8819 | 2 с
+эпоха 178/200: train logloss 0.2481 | val logloss 0.2469, accuracy 0.8816 | 2 с
+эпоха 179/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8820 | 2 с
+эпоха 180/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 181/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 182/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 183/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 184/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 185/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8818 | 2 с
+эпоха 186/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 187/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8818 | 2 с
+эпоха 188/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 189/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 190/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 191/200: train logloss 0.2481 | val logloss 0.2467, accuracy 0.8818 | 2 с
+эпоха 192/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 193/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 194/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 195/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 196/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8817 | 2 с
+эпоха 197/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 198/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 199/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+эпоха 200/200: train logloss 0.2481 | val logloss 0.2468, accuracy 0.8818 | 2 с
+
+=== 6-8-4-1: параметров 97 ===
+эпоха 1/200: train logloss 0.3785 | val logloss 0.2649, accuracy 0.8842 | 2 с
+эпоха 2/200: train logloss 0.2474 | val logloss 0.2385, accuracy 0.8873 | 3 с
+эпоха 3/200: train logloss 0.2359 | val logloss 0.2317, accuracy 0.8876 | 2 с
+эпоха 4/200: train logloss 0.2322 | val logloss 0.2296, accuracy 0.8876 | 2 с
+эпоха 5/200: train logloss 0.2307 | val logloss 0.2274, accuracy 0.8885 | 2 с
+эпоха 6/200: train logloss 0.2298 | val logloss 0.2265, accuracy 0.8886 | 2 с
+эпоха 7/200: train logloss 0.2291 | val logloss 0.2262, accuracy 0.8885 | 2 с
+эпоха 8/200: train logloss 0.2287 | val logloss 0.2261, accuracy 0.8881 | 3 с
+эпоха 9/200: train logloss 0.2284 | val logloss 0.2250, accuracy 0.8888 | 3 с
+эпоха 10/200: train logloss 0.2282 | val logloss 0.2248, accuracy 0.8888 | 2 с
+эпоха 11/200: train logloss 0.2280 | val logloss 0.2245, accuracy 0.8886 | 2 с
+эпоха 12/200: train logloss 0.2278 | val logloss 0.2249, accuracy 0.8885 | 3 с
+эпоха 13/200: train logloss 0.2277 | val logloss 0.2240, accuracy 0.8891 | 3 с
+эпоха 14/200: train logloss 0.2275 | val logloss 0.2245, accuracy 0.8881 | 2 с
+эпоха 15/200: train logloss 0.2274 | val logloss 0.2241, accuracy 0.8887 | 2 с
+эпоха 16/200: train logloss 0.2273 | val logloss 0.2243, accuracy 0.8884 | 3 с
+эпоха 17/200: train logloss 0.2272 | val logloss 0.2237, accuracy 0.8886 | 2 с
+эпоха 18/200: train logloss 0.2271 | val logloss 0.2230, accuracy 0.8891 | 2 с
+эпоха 19/200: train logloss 0.2270 | val logloss 0.2237, accuracy 0.8882 | 2 с
+эпоха 20/200: train logloss 0.2269 | val logloss 0.2239, accuracy 0.8884 | 2 с
+эпоха 21/200: train logloss 0.2269 | val logloss 0.2232, accuracy 0.8886 | 2 с
+эпоха 22/200: train logloss 0.2268 | val logloss 0.2232, accuracy 0.8885 | 2 с
+эпоха 23/200: train logloss 0.2268 | val logloss 0.2234, accuracy 0.8884 | 2 с
+эпоха 24/200: train logloss 0.2267 | val logloss 0.2230, accuracy 0.8884 | 2 с
+эпоха 25/200: train logloss 0.2267 | val logloss 0.2240, accuracy 0.8879 | 2 с
+эпоха 26/200: train logloss 0.2266 | val logloss 0.2226, accuracy 0.8887 | 3 с
+эпоха 27/200: train logloss 0.2266 | val logloss 0.2231, accuracy 0.8883 | 3 с
+эпоха 28/200: train logloss 0.2266 | val logloss 0.2231, accuracy 0.8882 | 3 с
+эпоха 29/200: train logloss 0.2265 | val logloss 0.2228, accuracy 0.8884 | 2 с
+эпоха 30/200: train logloss 0.2265 | val logloss 0.2224, accuracy 0.8886 | 3 с
+эпоха 31/200: train logloss 0.2265 | val logloss 0.2226, accuracy 0.8882 | 3 с
+эпоха 32/200: train logloss 0.2264 | val logloss 0.2231, accuracy 0.8878 | 3 с
+эпоха 33/200: train logloss 0.2264 | val logloss 0.2237, accuracy 0.8881 | 3 с
+эпоха 34/200: train logloss 0.2264 | val logloss 0.2226, accuracy 0.8882 | 3 с
+эпоха 35/200: train logloss 0.2264 | val logloss 0.2219, accuracy 0.8888 | 3 с
+эпоха 36/200: train logloss 0.2263 | val logloss 0.2228, accuracy 0.8882 | 2 с
+эпоха 37/200: train logloss 0.2263 | val logloss 0.2224, accuracy 0.8883 | 2 с
+эпоха 38/200: train logloss 0.2263 | val logloss 0.2225, accuracy 0.8882 | 3 с
+эпоха 39/200: train logloss 0.2263 | val logloss 0.2225, accuracy 0.8882 | 3 с
+эпоха 40/200: train logloss 0.2262 | val logloss 0.2224, accuracy 0.8880 | 3 с
+эпоха 41/200: train logloss 0.2262 | val logloss 0.2223, accuracy 0.8883 | 3 с
+эпоха 42/200: train logloss 0.2262 | val logloss 0.2220, accuracy 0.8885 | 3 с
+эпоха 43/200: train logloss 0.2262 | val logloss 0.2233, accuracy 0.8881 | 3 с
+эпоха 44/200: train logloss 0.2262 | val logloss 0.2231, accuracy 0.8879 | 3 с
+эпоха 45/200: train logloss 0.2262 | val logloss 0.2228, accuracy 0.8878 | 3 с
+эпоха 46/200: train logloss 0.2262 | val logloss 0.2223, accuracy 0.8883 | 2 с
+эпоха 47/200: train logloss 0.2262 | val logloss 0.2219, accuracy 0.8884 | 3 с
+эпоха 48/200: train logloss 0.2261 | val logloss 0.2219, accuracy 0.8883 | 3 с
+эпоха 49/200: train logloss 0.2261 | val logloss 0.2226, accuracy 0.8877 | 3 с
+эпоха 50/200: train logloss 0.2261 | val logloss 0.2222, accuracy 0.8882 | 3 с
+эпоха 51/200: train logloss 0.2261 | val logloss 0.2225, accuracy 0.8877 | 3 с
+эпоха 52/200: train logloss 0.2261 | val logloss 0.2228, accuracy 0.8877 | 3 с
+эпоха 53/200: train logloss 0.2261 | val logloss 0.2223, accuracy 0.8881 | 3 с
+эпоха 54/200: train logloss 0.2261 | val logloss 0.2220, accuracy 0.8883 | 3 с
+эпоха 55/200: train logloss 0.2261 | val logloss 0.2221, accuracy 0.8881 | 3 с
+эпоха 56/200: train logloss 0.2261 | val logloss 0.2219, accuracy 0.8883 | 3 с
+эпоха 57/200: train logloss 0.2261 | val logloss 0.2220, accuracy 0.8882 | 2 с
+эпоха 58/200: train logloss 0.2261 | val logloss 0.2224, accuracy 0.8880 | 2 с
+эпоха 59/200: train logloss 0.2261 | val logloss 0.2224, accuracy 0.8878 | 2 с
+эпоха 60/200: train logloss 0.2261 | val logloss 0.2218, accuracy 0.8885 | 2 с
+эпоха 61/200: train logloss 0.2261 | val logloss 0.2222, accuracy 0.8880 | 2 с
+эпоха 62/200: train logloss 0.2261 | val logloss 0.2224, accuracy 0.8877 | 2 с
+эпоха 63/200: train logloss 0.2260 | val logloss 0.2228, accuracy 0.8878 | 2 с
+эпоха 64/200: train logloss 0.2260 | val logloss 0.2221, accuracy 0.8879 | 2 с
+эпоха 65/200: train logloss 0.2261 | val logloss 0.2219, accuracy 0.8884 | 2 с
+эпоха 66/200: train logloss 0.2260 | val logloss 0.2220, accuracy 0.8882 | 2 с
+эпоха 67/200: train logloss 0.2260 | val logloss 0.2222, accuracy 0.8879 | 3 с
+эпоха 68/200: train logloss 0.2261 | val logloss 0.2224, accuracy 0.8878 | 3 с
+эпоха 69/200: train logloss 0.2260 | val logloss 0.2218, accuracy 0.8882 | 3 с
+эпоха 70/200: train logloss 0.2260 | val logloss 0.2221, accuracy 0.8881 | 3 с
+эпоха 71/200: train logloss 0.2260 | val logloss 0.2222, accuracy 0.8882 | 2 с
+эпоха 72/200: train logloss 0.2260 | val logloss 0.2224, accuracy 0.8879 | 2 с
+эпоха 73/200: train logloss 0.2260 | val logloss 0.2221, accuracy 0.8880 | 3 с
+эпоха 74/200: train logloss 0.2260 | val logloss 0.2224, accuracy 0.8880 | 3 с
+эпоха 75/200: train logloss 0.2260 | val logloss 0.2218, accuracy 0.8883 | 2 с
+эпоха 76/200: train logloss 0.2260 | val logloss 0.2220, accuracy 0.8881 | 3 с
+эпоха 77/200: train logloss 0.2260 | val logloss 0.2218, accuracy 0.8885 | 3 с
+эпоха 78/200: train logloss 0.2260 | val logloss 0.2225, accuracy 0.8877 | 2 с
+эпоха 79/200: train logloss 0.2260 | val logloss 0.2222, accuracy 0.8880 | 3 с
+эпоха 80/200: train logloss 0.2260 | val logloss 0.2221, accuracy 0.8881 | 3 с
+эпоха 81/200: train logloss 0.2260 | val logloss 0.2224, accuracy 0.8877 | 2 с
+эпоха 82/200: train logloss 0.2260 | val logloss 0.2219, accuracy 0.8883 | 2 с
+эпоха 83/200: train logloss 0.2260 | val logloss 0.2218, accuracy 0.8882 | 3 с
+эпоха 84/200: train logloss 0.2260 | val logloss 0.2223, accuracy 0.8878 | 3 с
+эпоха 85/200: train logloss 0.2260 | val logloss 0.2224, accuracy 0.8876 | 3 с
+эпоха 86/200: train logloss 0.2260 | val logloss 0.2219, accuracy 0.8881 | 2 с
+эпоха 87/200: train logloss 0.2260 | val logloss 0.2220, accuracy 0.8881 | 3 с
+эпоха 88/200: train logloss 0.2260 | val logloss 0.2222, accuracy 0.8880 | 3 с
+эпоха 89/200: train logloss 0.2260 | val logloss 0.2224, accuracy 0.8877 | 3 с
+эпоха 90/200: train logloss 0.2260 | val logloss 0.2226, accuracy 0.8876 | 2 с
+эпоха 91/200: train logloss 0.2260 | val logloss 0.2216, accuracy 0.8884 | 2 с
+эпоха 92/200: train logloss 0.2260 | val logloss 0.2221, accuracy 0.8879 | 2 с
+эпоха 93/200: train logloss 0.2260 | val logloss 0.2220, accuracy 0.8881 | 3 с
+эпоха 94/200: train logloss 0.2260 | val logloss 0.2224, accuracy 0.8880 | 3 с
+эпоха 95/200: train logloss 0.2260 | val logloss 0.2216, accuracy 0.8884 | 3 с
+эпоха 96/200: train logloss 0.2260 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 97/200: train logloss 0.2260 | val logloss 0.2225, accuracy 0.8876 | 3 с
+эпоха 98/200: train logloss 0.2260 | val logloss 0.2217, accuracy 0.8884 | 3 с
+эпоха 99/200: train logloss 0.2260 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 100/200: train logloss 0.2260 | val logloss 0.2218, accuracy 0.8883 | 3 с
+эпоха 101/200: train logloss 0.2260 | val logloss 0.2221, accuracy 0.8879 | 3 с
+эпоха 102/200: train logloss 0.2260 | val logloss 0.2225, accuracy 0.8876 | 3 с
+эпоха 103/200: train logloss 0.2260 | val logloss 0.2218, accuracy 0.8882 | 3 с
+эпоха 104/200: train logloss 0.2260 | val logloss 0.2220, accuracy 0.8880 | 3 с
+эпоха 105/200: train logloss 0.2260 | val logloss 0.2216, accuracy 0.8884 | 2 с
+эпоха 106/200: train logloss 0.2260 | val logloss 0.2224, accuracy 0.8877 | 3 с
+эпоха 107/200: train logloss 0.2260 | val logloss 0.2222, accuracy 0.8878 | 2 с
+эпоха 108/200: train logloss 0.2260 | val logloss 0.2219, accuracy 0.8882 | 2 с
+эпоха 109/200: train logloss 0.2260 | val logloss 0.2222, accuracy 0.8879 | 2 с
+эпоха 110/200: train logloss 0.2260 | val logloss 0.2219, accuracy 0.8881 | 2 с
+эпоха 111/200: train logloss 0.2260 | val logloss 0.2216, accuracy 0.8884 | 3 с
+эпоха 112/200: train logloss 0.2260 | val logloss 0.2220, accuracy 0.8879 | 3 с
+эпоха 113/200: train logloss 0.2259 | val logloss 0.2222, accuracy 0.8878 | 3 с
+эпоха 114/200: train logloss 0.2260 | val logloss 0.2218, accuracy 0.8881 | 2 с
+эпоха 115/200: train logloss 0.2260 | val logloss 0.2221, accuracy 0.8880 | 2 с
+эпоха 116/200: train logloss 0.2260 | val logloss 0.2225, accuracy 0.8877 | 3 с
+эпоха 117/200: train logloss 0.2260 | val logloss 0.2215, accuracy 0.8885 | 2 с
+эпоха 118/200: train logloss 0.2259 | val logloss 0.2221, accuracy 0.8879 | 3 с
+эпоха 119/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8879 | 3 с
+эпоха 120/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8880 | 3 с
+эпоха 121/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8883 | 3 с
+эпоха 122/200: train logloss 0.2259 | val logloss 0.2222, accuracy 0.8879 | 3 с
+эпоха 123/200: train logloss 0.2259 | val logloss 0.2223, accuracy 0.8877 | 3 с
+эпоха 124/200: train logloss 0.2259 | val logloss 0.2222, accuracy 0.8880 | 3 с
+эпоха 125/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8882 | 2 с
+эпоха 126/200: train logloss 0.2259 | val logloss 0.2224, accuracy 0.8877 | 3 с
+эпоха 127/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 128/200: train logloss 0.2259 | val logloss 0.2217, accuracy 0.8883 | 3 с
+эпоха 129/200: train logloss 0.2259 | val logloss 0.2217, accuracy 0.8883 | 3 с
+эпоха 130/200: train logloss 0.2259 | val logloss 0.2221, accuracy 0.8881 | 3 с
+эпоха 131/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 132/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8881 | 3 с
+эпоха 133/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 3 с
+эпоха 134/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8881 | 3 с
+эпоха 135/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 3 с
+эпоха 136/200: train logloss 0.2259 | val logloss 0.2221, accuracy 0.8881 | 3 с
+эпоха 137/200: train logloss 0.2259 | val logloss 0.2217, accuracy 0.8882 | 3 с
+эпоха 138/200: train logloss 0.2259 | val logloss 0.2224, accuracy 0.8877 | 2 с
+эпоха 139/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8883 | 3 с
+эпоха 140/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 141/200: train logloss 0.2259 | val logloss 0.2222, accuracy 0.8878 | 3 с
+эпоха 142/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 143/200: train logloss 0.2259 | val logloss 0.2217, accuracy 0.8882 | 3 с
+эпоха 144/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8881 | 3 с
+эпоха 145/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 3 с
+эпоха 146/200: train logloss 0.2259 | val logloss 0.2216, accuracy 0.8883 | 3 с
+эпоха 147/200: train logloss 0.2259 | val logloss 0.2225, accuracy 0.8877 | 3 с
+эпоха 148/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8881 | 3 с
+эпоха 149/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 150/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8882 | 3 с
+эпоха 151/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 152/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 153/200: train logloss 0.2259 | val logloss 0.2223, accuracy 0.8878 | 3 с
+эпоха 154/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8881 | 3 с
+эпоха 155/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 3 с
+эпоха 156/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8882 | 3 с
+эпоха 157/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 158/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8880 | 3 с
+эпоха 159/200: train logloss 0.2259 | val logloss 0.2217, accuracy 0.8882 | 3 с
+эпоха 160/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8881 | 3 с
+эпоха 161/200: train logloss 0.2259 | val logloss 0.2221, accuracy 0.8880 | 3 с
+эпоха 162/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 163/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8882 | 3 с
+эпоха 164/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8881 | 3 с
+эпоха 165/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 166/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8882 | 3 с
+эпоха 167/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8882 | 3 с
+эпоха 168/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 169/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 2 с
+эпоха 170/200: train logloss 0.2259 | val logloss 0.2217, accuracy 0.8882 | 3 с
+эпоха 171/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8881 | 3 с
+эпоха 172/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 3 с
+эпоха 173/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 3 с
+эпоха 174/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 3 с
+эпоха 175/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8881 | 3 с
+эпоха 176/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8880 | 3 с
+эпоха 177/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 178/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 2 с
+эпоха 179/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8881 | 2 с
+эпоха 180/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 2 с
+эпоха 181/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8880 | 2 с
+эпоха 182/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 2 с
+эпоха 183/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 184/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 185/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 3 с
+эпоха 186/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 187/200: train logloss 0.2259 | val logloss 0.2220, accuracy 0.8880 | 3 с
+эпоха 188/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 189/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 190/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8881 | 2 с
+эпоха 191/200: train logloss 0.2259 | val logloss 0.2218, accuracy 0.8881 | 2 с
+эпоха 192/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 193/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 194/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 195/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 196/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 197/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 198/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 2 с
+эпоха 199/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+эпоха 200/200: train logloss 0.2259 | val logloss 0.2219, accuracy 0.8881 | 3 с
+
+=== 6-16-8-1: параметров 257 ===
+эпоха 1/200: train logloss 0.3547 | val logloss 0.2671, accuracy 0.8835 | 3 с
+эпоха 2/200: train logloss 0.2497 | val logloss 0.2410, accuracy 0.8872 | 4 с
+эпоха 3/200: train logloss 0.2371 | val logloss 0.2336, accuracy 0.8883 | 3 с
+эпоха 4/200: train logloss 0.2335 | val logloss 0.2299, accuracy 0.8893 | 3 с
+эпоха 5/200: train logloss 0.2316 | val logloss 0.2295, accuracy 0.8882 | 3 с
+эпоха 6/200: train logloss 0.2306 | val logloss 0.2273, accuracy 0.8896 | 3 с
+эпоха 7/200: train logloss 0.2300 | val logloss 0.2271, accuracy 0.8891 | 3 с
+эпоха 8/200: train logloss 0.2295 | val logloss 0.2264, accuracy 0.8896 | 3 с
+эпоха 9/200: train logloss 0.2292 | val logloss 0.2270, accuracy 0.8886 | 3 с
+эпоха 10/200: train logloss 0.2290 | val logloss 0.2267, accuracy 0.8888 | 3 с
+эпоха 11/200: train logloss 0.2288 | val logloss 0.2269, accuracy 0.8883 | 3 с
+эпоха 12/200: train logloss 0.2287 | val logloss 0.2268, accuracy 0.8884 | 3 с
+эпоха 13/200: train logloss 0.2286 | val logloss 0.2264, accuracy 0.8886 | 3 с
+эпоха 14/200: train logloss 0.2285 | val logloss 0.2254, accuracy 0.8894 | 3 с
+эпоха 15/200: train logloss 0.2285 | val logloss 0.2246, accuracy 0.8900 | 3 с
+эпоха 16/200: train logloss 0.2283 | val logloss 0.2268, accuracy 0.8880 | 3 с
+эпоха 17/200: train logloss 0.2283 | val logloss 0.2256, accuracy 0.8889 | 3 с
+эпоха 18/200: train logloss 0.2283 | val logloss 0.2245, accuracy 0.8898 | 3 с
+эпоха 19/200: train logloss 0.2282 | val logloss 0.2248, accuracy 0.8895 | 3 с
+эпоха 20/200: train logloss 0.2282 | val logloss 0.2255, accuracy 0.8889 | 3 с
+эпоха 21/200: train logloss 0.2282 | val logloss 0.2249, accuracy 0.8893 | 3 с
+эпоха 22/200: train logloss 0.2281 | val logloss 0.2263, accuracy 0.8881 | 3 с
+эпоха 23/200: train logloss 0.2281 | val logloss 0.2254, accuracy 0.8888 | 3 с
+эпоха 24/200: train logloss 0.2281 | val logloss 0.2254, accuracy 0.8888 | 3 с
+эпоха 25/200: train logloss 0.2281 | val logloss 0.2250, accuracy 0.8891 | 3 с
+эпоха 26/200: train logloss 0.2280 | val logloss 0.2247, accuracy 0.8894 | 3 с
+эпоха 27/200: train logloss 0.2280 | val logloss 0.2246, accuracy 0.8893 | 3 с
+эпоха 28/200: train logloss 0.2280 | val logloss 0.2242, accuracy 0.8898 | 3 с
+эпоха 29/200: train logloss 0.2280 | val logloss 0.2243, accuracy 0.8896 | 3 с
+эпоха 30/200: train logloss 0.2280 | val logloss 0.2245, accuracy 0.8894 | 3 с
+эпоха 31/200: train logloss 0.2279 | val logloss 0.2253, accuracy 0.8886 | 3 с
+эпоха 32/200: train logloss 0.2279 | val logloss 0.2243, accuracy 0.8896 | 3 с
+эпоха 33/200: train logloss 0.2280 | val logloss 0.2244, accuracy 0.8894 | 3 с
+эпоха 34/200: train logloss 0.2279 | val logloss 0.2263, accuracy 0.8878 | 3 с
+эпоха 35/200: train logloss 0.2279 | val logloss 0.2249, accuracy 0.8888 | 3 с
+эпоха 36/200: train logloss 0.2279 | val logloss 0.2237, accuracy 0.8900 | 3 с
+эпоха 37/200: train logloss 0.2279 | val logloss 0.2247, accuracy 0.8890 | 3 с
+эпоха 38/200: train logloss 0.2279 | val logloss 0.2249, accuracy 0.8889 | 3 с
+эпоха 39/200: train logloss 0.2278 | val logloss 0.2243, accuracy 0.8894 | 3 с
+эпоха 40/200: train logloss 0.2279 | val logloss 0.2242, accuracy 0.8895 | 3 с
+эпоха 41/200: train logloss 0.2279 | val logloss 0.2253, accuracy 0.8885 | 3 с
+эпоха 42/200: train logloss 0.2279 | val logloss 0.2242, accuracy 0.8894 | 3 с
+эпоха 43/200: train logloss 0.2278 | val logloss 0.2247, accuracy 0.8890 | 3 с
+эпоха 44/200: train logloss 0.2278 | val logloss 0.2248, accuracy 0.8888 | 3 с
+эпоха 45/200: train logloss 0.2278 | val logloss 0.2243, accuracy 0.8893 | 3 с
+эпоха 46/200: train logloss 0.2278 | val logloss 0.2246, accuracy 0.8890 | 3 с
+эпоха 47/200: train logloss 0.2278 | val logloss 0.2241, accuracy 0.8895 | 3 с
+эпоха 48/200: train logloss 0.2278 | val logloss 0.2245, accuracy 0.8891 | 3 с
+эпоха 49/200: train logloss 0.2278 | val logloss 0.2244, accuracy 0.8892 | 3 с
+эпоха 50/200: train logloss 0.2278 | val logloss 0.2245, accuracy 0.8891 | 3 с
+эпоха 51/200: train logloss 0.2278 | val logloss 0.2249, accuracy 0.8887 | 3 с
+эпоха 52/200: train logloss 0.2278 | val logloss 0.2251, accuracy 0.8886 | 3 с
+эпоха 53/200: train logloss 0.2277 | val logloss 0.2259, accuracy 0.8878 | 3 с
+эпоха 54/200: train logloss 0.2278 | val logloss 0.2247, accuracy 0.8889 | 3 с
+эпоха 55/200: train logloss 0.2278 | val logloss 0.2253, accuracy 0.8883 | 4 с
+эпоха 56/200: train logloss 0.2278 | val logloss 0.2262, accuracy 0.8876 | 3 с
+эпоха 57/200: train logloss 0.2277 | val logloss 0.2245, accuracy 0.8890 | 3 с
+эпоха 58/200: train logloss 0.2277 | val logloss 0.2260, accuracy 0.8877 | 3 с
+эпоха 59/200: train logloss 0.2278 | val logloss 0.2251, accuracy 0.8885 | 3 с
+эпоха 60/200: train logloss 0.2277 | val logloss 0.2245, accuracy 0.8889 | 3 с
+эпоха 61/200: train logloss 0.2277 | val logloss 0.2253, accuracy 0.8883 | 3 с
+эпоха 62/200: train logloss 0.2278 | val logloss 0.2245, accuracy 0.8889 | 3 с
+эпоха 63/200: train logloss 0.2277 | val logloss 0.2255, accuracy 0.8881 | 3 с
+эпоха 64/200: train logloss 0.2277 | val logloss 0.2245, accuracy 0.8889 | 3 с
+эпоха 65/200: train logloss 0.2277 | val logloss 0.2248, accuracy 0.8887 | 3 с
+эпоха 66/200: train logloss 0.2277 | val logloss 0.2240, accuracy 0.8894 | 3 с
+эпоха 67/200: train logloss 0.2277 | val logloss 0.2247, accuracy 0.8887 | 3 с
+эпоха 68/200: train logloss 0.2277 | val logloss 0.2244, accuracy 0.8890 | 3 с
+эпоха 69/200: train logloss 0.2277 | val logloss 0.2239, accuracy 0.8894 | 3 с
+эпоха 70/200: train logloss 0.2277 | val logloss 0.2237, accuracy 0.8897 | 3 с
+эпоха 71/200: train logloss 0.2277 | val logloss 0.2248, accuracy 0.8886 | 3 с
+эпоха 72/200: train logloss 0.2277 | val logloss 0.2253, accuracy 0.8884 | 3 с
+эпоха 73/200: train logloss 0.2277 | val logloss 0.2238, accuracy 0.8895 | 3 с
+эпоха 74/200: train logloss 0.2277 | val logloss 0.2255, accuracy 0.8880 | 3 с
+эпоха 75/200: train logloss 0.2277 | val logloss 0.2241, accuracy 0.8892 | 3 с
+эпоха 76/200: train logloss 0.2277 | val logloss 0.2248, accuracy 0.8886 | 3 с
+эпоха 77/200: train logloss 0.2277 | val logloss 0.2245, accuracy 0.8889 | 3 с
+эпоха 78/200: train logloss 0.2277 | val logloss 0.2244, accuracy 0.8890 | 3 с
+эпоха 79/200: train logloss 0.2277 | val logloss 0.2237, accuracy 0.8895 | 3 с
+эпоха 80/200: train logloss 0.2276 | val logloss 0.2235, accuracy 0.8897 | 3 с
+эпоха 81/200: train logloss 0.2276 | val logloss 0.2240, accuracy 0.8893 | 3 с
+эпоха 82/200: train logloss 0.2277 | val logloss 0.2245, accuracy 0.8888 | 3 с
+эпоха 83/200: train logloss 0.2277 | val logloss 0.2258, accuracy 0.8877 | 3 с
+эпоха 84/200: train logloss 0.2277 | val logloss 0.2244, accuracy 0.8889 | 3 с
+эпоха 85/200: train logloss 0.2276 | val logloss 0.2251, accuracy 0.8883 | 3 с
+эпоха 86/200: train logloss 0.2276 | val logloss 0.2236, accuracy 0.8896 | 3 с
+эпоха 87/200: train logloss 0.2276 | val logloss 0.2241, accuracy 0.8893 | 3 с
+эпоха 88/200: train logloss 0.2276 | val logloss 0.2244, accuracy 0.8890 | 3 с
+эпоха 89/200: train logloss 0.2276 | val logloss 0.2241, accuracy 0.8892 | 3 с
+эпоха 90/200: train logloss 0.2276 | val logloss 0.2234, accuracy 0.8898 | 3 с
+эпоха 91/200: train logloss 0.2276 | val logloss 0.2248, accuracy 0.8885 | 3 с
+эпоха 92/200: train logloss 0.2276 | val logloss 0.2251, accuracy 0.8883 | 3 с
+эпоха 93/200: train logloss 0.2276 | val logloss 0.2240, accuracy 0.8892 | 3 с
+эпоха 94/200: train logloss 0.2276 | val logloss 0.2238, accuracy 0.8894 | 3 с
+эпоха 95/200: train logloss 0.2276 | val logloss 0.2244, accuracy 0.8889 | 3 с
+эпоха 96/200: train logloss 0.2276 | val logloss 0.2242, accuracy 0.8891 | 3 с
+эпоха 97/200: train logloss 0.2276 | val logloss 0.2243, accuracy 0.8889 | 4 с
+эпоха 98/200: train logloss 0.2276 | val logloss 0.2245, accuracy 0.8889 | 3 с
+эпоха 99/200: train logloss 0.2276 | val logloss 0.2241, accuracy 0.8892 | 3 с
+эпоха 100/200: train logloss 0.2276 | val logloss 0.2243, accuracy 0.8890 | 3 с
+эпоха 101/200: train logloss 0.2276 | val logloss 0.2233, accuracy 0.8899 | 3 с
+эпоха 102/200: train logloss 0.2276 | val logloss 0.2238, accuracy 0.8894 | 3 с
+эпоха 103/200: train logloss 0.2276 | val logloss 0.2239, accuracy 0.8894 | 3 с
+эпоха 104/200: train logloss 0.2276 | val logloss 0.2248, accuracy 0.8886 | 3 с
+эпоха 105/200: train logloss 0.2276 | val logloss 0.2243, accuracy 0.8890 | 3 с
+эпоха 106/200: train logloss 0.2276 | val logloss 0.2247, accuracy 0.8887 | 3 с
+эпоха 107/200: train logloss 0.2276 | val logloss 0.2241, accuracy 0.8892 | 3 с
+эпоха 108/200: train logloss 0.2275 | val logloss 0.2243, accuracy 0.8891 | 3 с
+эпоха 109/200: train logloss 0.2275 | val logloss 0.2238, accuracy 0.8896 | 3 с
+эпоха 110/200: train logloss 0.2275 | val logloss 0.2248, accuracy 0.8888 | 3 с
+эпоха 111/200: train logloss 0.2275 | val logloss 0.2237, accuracy 0.8896 | 4 с
+эпоха 112/200: train logloss 0.2275 | val logloss 0.2238, accuracy 0.8896 | 3 с
+эпоха 113/200: train logloss 0.2275 | val logloss 0.2241, accuracy 0.8893 | 3 с
+эпоха 114/200: train logloss 0.2274 | val logloss 0.2256, accuracy 0.8882 | 3 с
+эпоха 115/200: train logloss 0.2274 | val logloss 0.2255, accuracy 0.8881 | 3 с
+эпоха 116/200: train logloss 0.2274 | val logloss 0.2241, accuracy 0.8894 | 3 с
+эпоха 117/200: train logloss 0.2273 | val logloss 0.2241, accuracy 0.8893 | 3 с
+эпоха 118/200: train logloss 0.2271 | val logloss 0.2240, accuracy 0.8893 | 3 с
+эпоха 119/200: train logloss 0.2267 | val logloss 0.2228, accuracy 0.8900 | 3 с
+эпоха 120/200: train logloss 0.2263 | val logloss 0.2235, accuracy 0.8899 | 3 с
+эпоха 121/200: train logloss 0.2260 | val logloss 0.2230, accuracy 0.8902 | 3 с
+эпоха 122/200: train logloss 0.2258 | val logloss 0.2224, accuracy 0.8903 | 3 с
+эпоха 123/200: train logloss 0.2256 | val logloss 0.2216, accuracy 0.8909 | 3 с
+эпоха 124/200: train logloss 0.2255 | val logloss 0.2216, accuracy 0.8907 | 3 с
+эпоха 125/200: train logloss 0.2254 | val logloss 0.2220, accuracy 0.8906 | 3 с
+эпоха 126/200: train logloss 0.2253 | val logloss 0.2217, accuracy 0.8908 | 3 с
+эпоха 127/200: train logloss 0.2252 | val logloss 0.2222, accuracy 0.8904 | 3 с
+эпоха 128/200: train logloss 0.2251 | val logloss 0.2215, accuracy 0.8908 | 3 с
+эпоха 129/200: train logloss 0.2251 | val logloss 0.2215, accuracy 0.8907 | 3 с
+эпоха 130/200: train logloss 0.2251 | val logloss 0.2215, accuracy 0.8907 | 3 с
+эпоха 131/200: train logloss 0.2250 | val logloss 0.2210, accuracy 0.8910 | 3 с
+эпоха 132/200: train logloss 0.2250 | val logloss 0.2217, accuracy 0.8903 | 3 с
+эпоха 133/200: train logloss 0.2249 | val logloss 0.2215, accuracy 0.8906 | 3 с
+эпоха 134/200: train logloss 0.2249 | val logloss 0.2215, accuracy 0.8905 | 3 с
+эпоха 135/200: train logloss 0.2249 | val logloss 0.2210, accuracy 0.8908 | 3 с
+эпоха 136/200: train logloss 0.2249 | val logloss 0.2219, accuracy 0.8901 | 3 с
+эпоха 137/200: train logloss 0.2249 | val logloss 0.2211, accuracy 0.8907 | 3 с
+эпоха 138/200: train logloss 0.2248 | val logloss 0.2213, accuracy 0.8905 | 3 с
+эпоха 139/200: train logloss 0.2248 | val logloss 0.2213, accuracy 0.8905 | 3 с
+эпоха 140/200: train logloss 0.2248 | val logloss 0.2216, accuracy 0.8902 | 3 с
+эпоха 141/200: train logloss 0.2248 | val logloss 0.2228, accuracy 0.8891 | 3 с
+эпоха 142/200: train logloss 0.2248 | val logloss 0.2210, accuracy 0.8907 | 3 с
+эпоха 143/200: train logloss 0.2247 | val logloss 0.2213, accuracy 0.8905 | 3 с
+эпоха 144/200: train logloss 0.2247 | val logloss 0.2209, accuracy 0.8907 | 3 с
+эпоха 145/200: train logloss 0.2247 | val logloss 0.2215, accuracy 0.8902 | 4 с
+эпоха 146/200: train logloss 0.2247 | val logloss 0.2212, accuracy 0.8905 | 3 с
+эпоха 147/200: train logloss 0.2247 | val logloss 0.2213, accuracy 0.8904 | 3 с
+эпоха 148/200: train logloss 0.2247 | val logloss 0.2217, accuracy 0.8899 | 4 с
+эпоха 149/200: train logloss 0.2247 | val logloss 0.2215, accuracy 0.8901 | 3 с
+эпоха 150/200: train logloss 0.2247 | val logloss 0.2217, accuracy 0.8900 | 3 с
+эпоха 151/200: train logloss 0.2247 | val logloss 0.2214, accuracy 0.8902 | 3 с
+эпоха 152/200: train logloss 0.2247 | val logloss 0.2216, accuracy 0.8901 | 4 с
+эпоха 153/200: train logloss 0.2247 | val logloss 0.2211, accuracy 0.8905 | 4 с
+эпоха 154/200: train logloss 0.2246 | val logloss 0.2212, accuracy 0.8904 | 3 с
+эпоха 155/200: train logloss 0.2246 | val logloss 0.2215, accuracy 0.8900 | 4 с
+эпоха 156/200: train logloss 0.2246 | val logloss 0.2221, accuracy 0.8896 | 3 с
+эпоха 157/200: train logloss 0.2246 | val logloss 0.2210, accuracy 0.8905 | 3 с
+эпоха 158/200: train logloss 0.2246 | val logloss 0.2214, accuracy 0.8902 | 3 с
+эпоха 159/200: train logloss 0.2246 | val logloss 0.2214, accuracy 0.8901 | 3 с
+эпоха 160/200: train logloss 0.2246 | val logloss 0.2209, accuracy 0.8906 | 3 с
+эпоха 161/200: train logloss 0.2246 | val logloss 0.2210, accuracy 0.8905 | 3 с
+эпоха 162/200: train logloss 0.2246 | val logloss 0.2209, accuracy 0.8906 | 3 с
+эпоха 163/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 164/200: train logloss 0.2246 | val logloss 0.2214, accuracy 0.8901 | 3 с
+эпоха 165/200: train logloss 0.2246 | val logloss 0.2212, accuracy 0.8903 | 3 с
+эпоха 166/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 167/200: train logloss 0.2246 | val logloss 0.2218, accuracy 0.8897 | 3 с
+эпоха 168/200: train logloss 0.2246 | val logloss 0.2215, accuracy 0.8900 | 3 с
+эпоха 169/200: train logloss 0.2246 | val logloss 0.2215, accuracy 0.8900 | 3 с
+эпоха 170/200: train logloss 0.2246 | val logloss 0.2215, accuracy 0.8901 | 3 с
+эпоха 171/200: train logloss 0.2246 | val logloss 0.2211, accuracy 0.8904 | 3 с
+эпоха 172/200: train logloss 0.2246 | val logloss 0.2217, accuracy 0.8899 | 3 с
+эпоха 173/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 174/200: train logloss 0.2246 | val logloss 0.2211, accuracy 0.8904 | 3 с
+эпоха 175/200: train logloss 0.2246 | val logloss 0.2210, accuracy 0.8905 | 3 с
+эпоха 176/200: train logloss 0.2246 | val logloss 0.2212, accuracy 0.8903 | 3 с
+эпоха 177/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8901 | 3 с
+эпоха 178/200: train logloss 0.2246 | val logloss 0.2217, accuracy 0.8898 | 3 с
+эпоха 179/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 180/200: train logloss 0.2246 | val logloss 0.2215, accuracy 0.8899 | 3 с
+эпоха 181/200: train logloss 0.2246 | val logloss 0.2216, accuracy 0.8899 | 3 с
+эпоха 182/200: train logloss 0.2246 | val logloss 0.2212, accuracy 0.8903 | 3 с
+эпоха 183/200: train logloss 0.2246 | val logloss 0.2214, accuracy 0.8901 | 3 с
+эпоха 184/200: train logloss 0.2246 | val logloss 0.2211, accuracy 0.8903 | 3 с
+эпоха 185/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 186/200: train logloss 0.2246 | val logloss 0.2212, accuracy 0.8903 | 3 с
+эпоха 187/200: train logloss 0.2246 | val logloss 0.2214, accuracy 0.8900 | 3 с
+эпоха 188/200: train logloss 0.2246 | val logloss 0.2212, accuracy 0.8903 | 3 с
+эпоха 189/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 190/200: train logloss 0.2246 | val logloss 0.2212, accuracy 0.8903 | 3 с
+эпоха 191/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 192/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 193/200: train logloss 0.2246 | val logloss 0.2212, accuracy 0.8903 | 3 с
+эпоха 194/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 195/200: train logloss 0.2246 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 196/200: train logloss 0.2245 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 197/200: train logloss 0.2245 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 198/200: train logloss 0.2245 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 199/200: train logloss 0.2245 | val logloss 0.2213, accuracy 0.8902 | 3 с
+эпоха 200/200: train logloss 0.2245 | val logloss 0.2213, accuracy 0.8902 | 3 с
+
+=== Примеры предсказаний (вероятность выхода) ===
+сценарий                                         o     c     e     x  d |     6-8-1 |   6-8-4-1 |  6-16-8-1
+растущая, лонг, выход рядом со входом         0.10  0.90  0.40  0.45  0 |     1.000 |     1.000 |     1.000
+растущая, лонг, тейк у максимума              0.10  0.90  0.30  0.95  0 |     1.000 |     0.998 |     1.000
+падающая, лонг, тейк у максимума              0.90  0.10  0.30  0.95  0 |     0.036 |     0.058 |     0.044
+растущая, шорт, тейк у минимума               0.10  0.90  0.70  0.05  1 |     0.035 |     0.057 |     0.041
+падающая, шорт, тейк у минимума               0.90  0.10  0.70  0.05  1 |     1.000 |     0.999 |     1.000
+падающая, шорт, выход рядом со входом         0.90  0.10  0.50  0.45  1 |     1.000 |     1.000 |     1.000
+доджи, вход 0.5, выход 0.8, лонг              0.50  0.50  0.50  0.80  0 |     0.956 |     0.976 |     0.941
+доджи, вход 0.5, выход 0.2, шорт              0.50  0.50  0.50  0.20  1 |     0.957 |     0.967 |     0.956
+лонг: вход у минимума, выход у максимума      0.50  0.50  0.05  0.95  0 |     0.363 |     0.368 |     0.544
+шорт: вход у максимума, выход у минимума      0.50  0.50  0.95  0.05  1 |     0.367 |     0.384 |     0.542
+лонг: выход почти равен входу                 0.30  0.70  0.50  0.51  0 |     1.000 |     1.000 |     1.000
+
+Веса сохранены
