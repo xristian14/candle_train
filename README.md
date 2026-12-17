@@ -63,7 +63,7 @@ Here are the results, showing examples across different MLP architectures, their
 | :---: | :---: | :---: |
 | $96 | $109 | Long |
 
-**MLP input vector:** `[0.10, 0.90, 0.30, 0.95, 0]`
+**MLP input vector:** `[0.10, 0.90, 0.30, 0.95, 0.65, 0]`
 
 
 
