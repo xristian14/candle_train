@@ -6,7 +6,7 @@ I decided to conduct a statistical test using examples and train an MLP neural n
 
 This resulted in a dataset consisting of 42,000,000 training examples and an additional 6,000,000 validation examples. There were a total of 1,200,000 candlesticks.
 
-The inputs are: o, c, e, x, |x-e|, d.
+The inputs are: o, c, e, x, d, |x-e|.
 
 o (open-low)/(high-low) (where the candle’s open was relative to the candle’s range)
 
@@ -16,9 +16,9 @@ e (entry-low)/(high-low) (where the entry point was relative to the candle’s r
 
 x (exit-low)/(high-low) (where the exit point was relative to the candle’s range)
 
-|x-e| (the absolute value of the difference between the entry and exit points, to simplify the MLP task)
-
 d (direction, 0 long, 1 short)
+
+|x-e| (the absolute value of the difference between the entry and exit points, to simplify the MLP task)
 
 Output: probability of exit 1 or 0.
 
